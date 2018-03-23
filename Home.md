@@ -1,11 +1,11 @@
-[[Notes|notes]]
+[[Notes|Notes]]
 
-[[Reading List|rl]]
+[[Reading List|Reading List]]
 
-[[References|ref]]
+[[References|References]]
 
-[[Models|models]]
+[[Models|Models]]
 
-[[Pipeline|pipeline]]
+[[Pipeline|Pipeline]]
 
 

@@ -1,0 +1,16 @@
+{| 
+| Model 
+| Assumptions (relative to ref) 
+| Results 
+|-
+| Reference ([[Giacomantonio 2010|Giacom]]) 
+|* Only genes involved are FGF8, Emx2, Sp8, Pax6, Coup-tfi
+* Initial state: only FGF8 and only at anterior pole
+* Gradients don't support opposites, or inhibit similars.
+* Nodes are updated asynchronously
+* A veto is used rather than a threshold.
+* mRNA degrades after one time step.
+* Genes switch off after one time step, they need permanent regulation by the proteins.
+* The absence of an inhibitor (0), will turn on gene (NOT 0). 
+| Hypothesised network fails, 2 bests given 
+|}

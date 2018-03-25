@@ -12,5 +12,9 @@
 * mRNA degrades after one time step.
 * Genes switch off after one time step, they need permanent regulation by the proteins.
 * The absence of an inhibitor (0), will turn on gene (NOT 0). 
-| Hypothesised network fails, 2 bests given 
+| Hypothesised network fails, 2 bests given
+|-
+| V1
+|* REMOVED 'Nodes are updated asynchronously'
+| Hypothesised network, and Giacomantonio's 2 best fail. About 2% reach desired anterior, 10% posterior, but no conjunction
 |}

@@ -16,5 +16,5 @@
 |-
 | V1
 |* REMOVED 'Nodes are updated asynchronously'
-| Hypothesised network, and Giacomantonio's 2 best fail. About 2% reach desired anterior, 10% posterior, but no conjunction
+| Hypothesised network, and Giacomantonio's 2 best fail. About 2% reach desired anterior, 10% posterior, roughly 0.01% conjunction
 |}

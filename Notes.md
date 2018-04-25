@@ -1,3 +1,3 @@
 ### Notes on Papers
 
-[[Giacomantonio and Goodhill|Giacom]]
+[[Giacomantonio and Goodhill|Giacomantonio 2010]]
